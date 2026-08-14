@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Raw wireless captures — never commit, even sanitized derivatives go through review first
+captures/
+*.pcap
+*.cap
+*.pcapng
+
+# MAC-address / device logs — personal data, stays local
+**/mac-logs/
+**/*.maclog
+**/*.maclog.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
